@@ -11,7 +11,7 @@
 <li><a href="" aria-current="page">GeoUtilities</a></li></ul>
 <h1>Class GeoUtilities<code class="tsd-tag">Abstract</code></h1></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L91">packages/geoview-core/src/geo/utils/utilities.ts:91</a></li></ul></aside>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L92">packages/geoview-core/src/geo/utils/utilities.ts:92</a></li></ul></aside>
 <section class="tsd-panel-group tsd-index-group">
 <section class="tsd-panel tsd-index-panel">
 <details class="tsd-index-content tsd-accordion" open><summary class="tsd-accordion-summary tsd-index-summary"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
@@ -54,6 +54,8 @@
 <a href="#getesriservicemetadata" class="tsd-index-link deprecated"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>ESRI<wbr/>Service<wbr/>Metadata</span></a>
 <a href="#getextentintersection" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Extent<wbr/>Intersection</span></a>
 <a href="#getextentunion" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Extent<wbr/>Union</span></a>
+<a href="#getfeaturesgeometryextent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Features<wbr/>Geometry<wbr/>Extent</span></a>
+<a href="#getfeaturesoidfieldname" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Features<wbr/>Oid<wbr/>Field<wbr/>Name</span></a>
 <a href="#getgeojsoncoordinates" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Geo<wbr/>Json<wbr/>Coordinates</span></a>
 <a href="#getgeojsonpolygons" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Geo<wbr/>Json<wbr/>Polygons</span></a>
 <a href="#getlayericonimage" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Layer<wbr/>Icon<wbr/>Image</span></a>
@@ -66,6 +68,7 @@
 <a href="#getwfsservicemetadata" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>WFS<wbr/>Service<wbr/>Metadata</span></a>
 <a href="#getwmsservicemetadata" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>WMS<wbr/>Service<wbr/>Metadata</span></a>
 <a href="#getwmtsservicemetadata" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>WMTS<wbr/>Service<wbr/>Metadata</span></a>
+<a href="#hasfeaturegeometryextent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Feature<wbr/>Geometry<wbr/>Extent</span></a>
 <a href="#isesriproxy" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Esri<wbr/>Proxy</span></a>
 <a href="#isextentlonlat" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Extent<wbr/>Lon<wbr/>Lat</span></a>
 <a href="#isgeojsonobject" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Geo<wbr/>JSON<wbr/>Object</span></a>
@@ -74,6 +77,7 @@
 <a href="#isunwrappedlonlatcoord" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Unwrapped<wbr/>Lon<wbr/>Lat<wbr/>Coord</span></a>
 <a href="#isvalidextent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Valid<wbr/>Extent</span></a>
 <a href="#isvalidlonlatcoord" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Valid<wbr/>Lon<wbr/>Lat<wbr/>Coord</span></a>
+<a href="#isvalidorderedextent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Valid<wbr/>Ordered<wbr/>Extent</span></a>
 <a href="#isvectorlegend" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Vector<wbr/>Legend</span></a>
 <a href="#polygontoextent" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>polygon<wbr/>To<wbr/>Extent</span></a>
 <a href="#readepsgofgeojson" class="tsd-index-link"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>EPSG<wbr/>Of<wbr/>Geo<wbr/>JSON</span></a>
@@ -112,14 +116,14 @@
 <div class="tsd-comment tsd-typography"><p>The base URL for <a href="http://EPSG.io">EPSG.io</a>, used for projection lookups.</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L98">packages/geoview-core/src/geo/utils/utilities.ts:98</a></li></ul></aside></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L99">packages/geoview-core/src/geo/utils/utilities.ts:99</a></li></ul></aside></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="iso_8601_ref_dimension_interval"><code class="tsd-tag">Static</code> <code class="tsd-tag">Readonly</code><span>ISO_<wbr/>8601_<wbr/>REF_<wbr/>DIMENSION_<wbr/>INTERVAL</span><a href="#iso_8601_ref_dimension_interval" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <div class="tsd-signature"><span class="tsd-kind-property">ISO_8601_REF_DIMENSION_INTERVAL</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">&quot;https://docs.digi.com//resources/documentation/digidocs/90001488-13/default.htm#reference/r_iso_8601_duration_format.htm&quot;</span><span class="tsd-signature-symbol"> = &#39;https://docs.digi.com//resources/documentation/digidocs/90001488-13/default.htm#reference/r_iso_8601_duration_format.htm&#39;</span></div>
 <div class="tsd-comment tsd-typography"><p>The ISO reference url for the dimension interval tags</p>
 </div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L101">packages/geoview-core/src/geo/utils/utilities.ts:101</a></li></ul></aside></section></section></details>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L102">packages/geoview-core/src/geo/utils/utilities.ts:102</a></li></ul></aside></section></section></details>
 <details class="tsd-panel-group tsd-member-group tsd-accordion" open><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>
 <h2 class="tsd-anchor-link" id="methods-1">Methods<a href="#methods-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h2></summary>
 <section>
@@ -140,7 +144,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">]</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The 2D extent [minX, minY, maxX, maxY], or undefined when the bbox length is unsupported</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2004">packages/geoview-core/src/geo/utils/utilities.ts:2004</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2057">packages/geoview-core/src/geo/utils/utilities.ts:2057</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="bufferextent"><code class="tsd-tag">Static</code><span>buffer<wbr/>Extent</span><a href="#bufferextent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -161,7 +165,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Extent</span></h4><p>Buffered extent</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2160">packages/geoview-core/src/geo/utils/utilities.ts:2160</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2213">packages/geoview-core/src/geo/utils/utilities.ts:2213</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="calculatedistance"><code class="tsd-tag">Static</code><span>calculate<wbr/>Distance</span><a href="#calculatedistance" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -185,7 +189,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">sections</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">;</span> <span class="tsd-kind-property">total</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">number</span> <span class="tsd-signature-symbol">}</span></h4><p>The total distance in kilometers and distance for each section</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2070">packages/geoview-core/src/geo/utils/utilities.ts:2070</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2123">packages/geoview-core/src/geo/utils/utilities.ts:2123</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="converttypefeaturestyletoopenlayersstyle"><code class="tsd-tag">Static</code><span>convert<wbr/>Type<wbr/>Feature<wbr/>Style<wbr/>To<wbr/>Open<wbr/>Layers<wbr/>Style</span><a href="#converttypefeaturestyletoopenlayersstyle" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -203,7 +207,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Style</span></h4><p>An Open Layers styling for drawing on a map</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1804">packages/geoview-core/src/geo/utils/utilities.ts:1804</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1805">packages/geoview-core/src/geo/utils/utilities.ts:1805</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="coordformatdms"><code class="tsd-tag">Static</code><span>coord<wbr/>Format<wbr/>DMS</span><a href="#coordformatdms" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -221,7 +225,7 @@
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>The formatted value</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1788">packages/geoview-core/src/geo/utils/utilities.ts:1788</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1789">packages/geoview-core/src/geo/utils/utilities.ts:1789</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="createemptybasemap"><code class="tsd-tag">Static</code><span>create<wbr/>Empty<wbr/>Basemap</span><a href="#createemptybasemap" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -234,7 +238,7 @@ so the viewer will not fails if basemap is not avialable.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">TileLayer</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">OSM</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">XYZ</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">VectorTile</span><span class="tsd-signature-symbol">&lt;</span><span class="tsd-signature-type">RenderFeature</span><span class="tsd-signature-symbol">&gt;</span><span class="tsd-signature-symbol">&gt;</span></h4><p>The created empty basemap</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1763">packages/geoview-core/src/geo/utils/utilities.ts:1763</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1764">packages/geoview-core/src/geo/utils/utilities.ts:1764</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ensureservicerequesturl"><code class="tsd-tag">Static</code><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url</span><a href="#ensureservicerequesturl" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -265,7 +269,7 @@ If the <code>VERSION</code> parameter is missing, a default value of 1.3.0 is ad
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>The normalized and fully qualified service request URL</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L143">packages/geoview-core/src/geo/utils/utilities.ts:143</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L144">packages/geoview-core/src/geo/utils/utilities.ts:144</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ensureservicerequesturldescribefeaturetype"><code class="tsd-tag">Static</code><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Describe<wbr/>Feature<wbr/>Type</span><a href="#ensureservicerequesturldescribefeaturetype" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -292,7 +296,7 @@ If the <code>VERSION</code> parameter is missing, a default value of 1.3.0 is ad
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>A fully qualified DescribeFeatureType request URL</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L209">packages/geoview-core/src/geo/utils/utilities.ts:209</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L210">packages/geoview-core/src/geo/utils/utilities.ts:210</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ensureservicerequesturlgetcapabilities"><code class="tsd-tag">Static</code><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Capabilities</span><a href="#ensureservicerequesturlgetcapabilities" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -316,7 +320,7 @@ If the <code>VERSION</code> parameter is missing, a default value of 1.3.0 is ad
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>A fully qualified GetCapabilities request URL</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L165">packages/geoview-core/src/geo/utils/utilities.ts:165</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L166">packages/geoview-core/src/geo/utils/utilities.ts:166</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ensureservicerequesturlgetfeature"><code class="tsd-tag">Static</code><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Feature</span><a href="#ensureservicerequesturlgetfeature" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -346,7 +350,7 @@ If the <code>VERSION</code> parameter is missing, a default value of 1.3.0 is ad
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>A fully qualified GetFeature request URL</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L229">packages/geoview-core/src/geo/utils/utilities.ts:229</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L230">packages/geoview-core/src/geo/utils/utilities.ts:230</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ensureservicerequesturlgetlegendgraphic"><code class="tsd-tag">Static</code><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Legend<wbr/>Graphic</span><a href="#ensureservicerequesturlgetlegendgraphic" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -373,7 +377,7 @@ If the <code>VERSION</code> parameter is missing, a default value of 1.3.0 is ad
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>A fully qualified GetLegendGraphic request URL</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L195">packages/geoview-core/src/geo/utils/utilities.ts:195</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L196">packages/geoview-core/src/geo/utils/utilities.ts:196</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ensureservicerequesturlgetstyles"><code class="tsd-tag">Static</code><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Styles</span><a href="#ensureservicerequesturlgetstyles" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -397,7 +401,7 @@ If the <code>VERSION</code> parameter is missing, a default value of 1.3.0 is ad
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>A fully qualified GetStyles request URL</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L180">packages/geoview-core/src/geo/utils/utilities.ts:180</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L181">packages/geoview-core/src/geo/utils/utilities.ts:181</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ensureurlforopenlayerssource"><code class="tsd-tag">Static</code><span>ensure<wbr/>URL<wbr/>For<wbr/>Open<wbr/>Layers<wbr/>Source</span><a href="#ensureurlforopenlayerssource" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -422,7 +426,7 @@ to remove from the URL</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>The normalized URL with the specified parameters removed</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L267">packages/geoview-core/src/geo/utils/utilities.ts:267</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L268">packages/geoview-core/src/geo/utils/utilities.ts:268</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="esriconvertesrigeometrytypetoolgeometrytype"><code class="tsd-tag">Static</code><span>esri<wbr/>Convert<wbr/>Esri<wbr/>Geometry<wbr/>Type<wbr/>To<wbr/>OL<wbr/>Geometry<wbr/>Type</span><a href="#esriconvertesrigeometrytypetoolgeometrytype" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -444,7 +448,7 @@ to remove from the URL</p>
 <h4 class="tsd-anchor-link" id="throws">Throws<a href="#throws" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>When the geometry type is not supported</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2279">packages/geoview-core/src/geo/utils/utilities.ts:2279</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2332">packages/geoview-core/src/geo/utils/utilities.ts:2332</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="extenttopolygon"><code class="tsd-tag">Static</code><span>extent<wbr/>To<wbr/>Polygon</span><a href="#extenttopolygon" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -462,7 +466,7 @@ to remove from the URL</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Polygon</span></h4><p>The created polygon</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1884">packages/geoview-core/src/geo/utils/utilities.ts:1884</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1885">packages/geoview-core/src/geo/utils/utilities.ts:1885</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="fetchjsonwithproxyfallback"><code class="tsd-tag">Static</code><span>fetch<wbr/>Json<wbr/>With<wbr/>Proxy<wbr/>Fallback</span><a href="#fetchjsonwithproxyfallback" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -506,7 +510,7 @@ to remove from the URL</p>
 <h4 class="tsd-anchor-link" id="throws-5">Throws<a href="#throws-5" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>When a network issue happened and no proxy is available</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L470">packages/geoview-core/src/geo/utils/utilities.ts:470</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L471">packages/geoview-core/src/geo/utils/utilities.ts:471</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="fetchtextwithproxyfallback"><code class="tsd-tag">Static</code><span>fetch<wbr/>Text<wbr/>With<wbr/>Proxy<wbr/>Fallback</span><a href="#fetchtextwithproxyfallback" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -546,7 +550,7 @@ to remove from the URL</p>
 <h4 class="tsd-anchor-link" id="throws-10">Throws<a href="#throws-10" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>When a network issue happened</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L522">packages/geoview-core/src/geo/utils/utilities.ts:522</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L523">packages/geoview-core/src/geo/utils/utilities.ts:523</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="geojsontogeometry"><code class="tsd-tag">Static</code><span>geojson<wbr/>To<wbr/>Geometry</span><a href="#geojsontogeometry" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -567,7 +571,7 @@ to remove from the URL</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Geometry</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The Geometry representation of the geojson, or undefined if no geojson is provided</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1242">packages/geoview-core/src/geo/utils/utilities.ts:1242</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1243">packages/geoview-core/src/geo/utils/utilities.ts:1243</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="geometriesareequal"><code class="tsd-tag">Static</code><span>geometries<wbr/>Are<wbr/>Equal</span><a href="#geometriesareequal" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -589,7 +593,7 @@ to remove from the URL</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p>Whether the two geometries are equal or not</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2130">packages/geoview-core/src/geo/utils/utilities.ts:2130</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2183">packages/geoview-core/src/geo/utils/utilities.ts:2183</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="geometrytowkt"><code class="tsd-tag">Static</code><span>geometry<wbr/>To<wbr/>WKT</span><a href="#geometrytowkt" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -607,7 +611,7 @@ to remove from the URL</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The WKT representation of the geometry, or undefined if no geometry is provided</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1210">packages/geoview-core/src/geo/utils/utilities.ts:1210</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1211">packages/geoview-core/src/geo/utils/utilities.ts:1211</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getarea"><code class="tsd-tag">Static</code><span>get<wbr/>Area</span><a href="#getarea" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -625,7 +629,7 @@ to remove from the URL</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><p>The area of the given geometry</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2042">packages/geoview-core/src/geo/utils/utilities.ts:2042</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2095">packages/geoview-core/src/geo/utils/utilities.ts:2095</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getbaseurl"><code class="tsd-tag">Static</code><span>get<wbr/>Base<wbr/>Url</span><a href="#getbaseurl" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -644,7 +648,7 @@ removing any query parameters, hash fragments, or authentication data.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>The normalized base URL consisting of the origin and pathname</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L121">packages/geoview-core/src/geo/utils/utilities.ts:121</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L122">packages/geoview-core/src/geo/utils/utilities.ts:122</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getdefaultdrawingstyle"><code class="tsd-tag">Static</code><span>get<wbr/>Default<wbr/>Drawing<wbr/>Style</span><a href="#getdefaultdrawingstyle" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -668,7 +672,7 @@ removing any query parameters, hash fragments, or authentication data.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Style</span></h4><p>An Open Layers styling for drawing on a map</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1606">packages/geoview-core/src/geo/utils/utilities.ts:1606</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1607">packages/geoview-core/src/geo/utils/utilities.ts:1607</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getesriservicemetadata"><code class="tsd-tag">Static</code><span class="deprecated">get<wbr/>ESRI<wbr/>Service<wbr/>Metadata</span><a href="#getesriservicemetadata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -692,7 +696,7 @@ removing any query parameters, hash fragments, or authentication data.</p>
 </ul>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L299">packages/geoview-core/src/geo/utils/utilities.ts:299</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L300">packages/geoview-core/src/geo/utils/utilities.ts:300</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getextentintersection"><code class="tsd-tag">Static</code><span>get<wbr/>Extent<wbr/>Intersection</span><a href="#getextentintersection" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -713,7 +717,7 @@ removing any query parameters, hash fragments, or authentication data.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Extent</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The intersection of the extents, or the valid extent when the other one is undefined or contains NaN values</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1858">packages/geoview-core/src/geo/utils/utilities.ts:1858</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1859">packages/geoview-core/src/geo/utils/utilities.ts:1859</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getextentunion"><code class="tsd-tag">Static</code><span>get<wbr/>Extent<wbr/>Union</span><a href="#getextentunion" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -734,7 +738,43 @@ removing any query parameters, hash fragments, or authentication data.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Extent</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The union of the extents, or the valid extent when the other one is undefined or contains NaN values</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1831">packages/geoview-core/src/geo/utils/utilities.ts:1831</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1832">packages/geoview-core/src/geo/utils/utilities.ts:1832</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getfeaturesgeometryextent"><code class="tsd-tag">Static</code><span>get<wbr/>Features<wbr/>Geometry<wbr/>Extent</span><a href="#getfeaturesgeometryextent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getfeaturesgeometryextent-1"><span class="tsd-kind-call-signature">getFeaturesGeometryExtent</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">features</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">TypeFeatureInfoEntry</span><span class="tsd-signature-symbol">[]</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Extent</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span><a href="#getfeaturesgeometryextent-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Unions the geometry extents of feature info entries, ignoring entries rejected by <code>hasFeatureGeometryExtent</code>.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">features</span>: <span class="tsd-signature-type">TypeFeatureInfoEntry</span><span class="tsd-signature-symbol">[]</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></span>
+<div class="tsd-comment tsd-typography"><p>The feature info entries</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Extent</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The union of the geometry extents, or undefined when no entry has a valid geometry extent</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1962">packages/geoview-core/src/geo/utils/utilities.ts:1962</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="getfeaturesoidfieldname"><code class="tsd-tag">Static</code><span>get<wbr/>Features<wbr/>Oid<wbr/>Field<wbr/>Name</span><a href="#getfeaturesoidfieldname" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="getfeaturesoidfieldname-1"><span class="tsd-kind-call-signature">getFeaturesOidFieldName</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">features</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">TypeFeatureInfoEntry</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span><a href="#getfeaturesoidfieldname-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Gets the name of the object id field of feature info entries, from the first entry that has one.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">features</span>: <span class="tsd-signature-type">TypeFeatureInfoEntry</span><span class="tsd-signature-symbol">[]</span></span>
+<div class="tsd-comment tsd-typography"><p>The feature info entries</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The object id field name, or undefined when no entry has an object id field</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1975">packages/geoview-core/src/geo/utils/utilities.ts:1975</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getgeojsoncoordinates"><code class="tsd-tag">Static</code><span>get<wbr/>Geo<wbr/>Json<wbr/>Coordinates</span><a href="#getgeojsoncoordinates" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -752,7 +792,7 @@ removing any query parameters, hash fragments, or authentication data.</p>
 <h4 class="tsd-returns-title">Returns <a href="../types/Coordinate.html" class="tsd-signature-type tsd-kind-type-alias">Coordinate</a><span class="tsd-signature-symbol">[]</span></h4><p>The 2D positions of the geometry, or an empty array when the value is not a GeoJSON geometry</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1268">packages/geoview-core/src/geo/utils/utilities.ts:1268</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1269">packages/geoview-core/src/geo/utils/utilities.ts:1269</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getgeojsonpolygons"><code class="tsd-tag">Static</code><span>get<wbr/>Geo<wbr/>Json<wbr/>Polygons</span><a href="#getgeojsonpolygons" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -770,7 +810,7 @@ removing any query parameters, hash fragments, or authentication data.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-symbol">[</span><span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">,</span> <span class="tsd-signature-type">number</span><span class="tsd-signature-symbol">]</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">[]</span><span class="tsd-signature-symbol">[]</span></h4><p>Polygons as arrays of valid rings, in the GeoJSON coordinate order</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1295">packages/geoview-core/src/geo/utils/utilities.ts:1295</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1296">packages/geoview-core/src/geo/utils/utilities.ts:1296</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getlayericonimage"><code class="tsd-tag">Static</code><span>get<wbr/>Layer<wbr/>Icon<wbr/>Image</span><a href="#getlayericonimage" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -821,7 +861,7 @@ Notes:</li>
 or <code>undefined</code> if no legend is provided.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1015">packages/geoview-core/src/geo/utils/utilities.ts:1015</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1016">packages/geoview-core/src/geo/utils/utilities.ts:1016</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getlayeritemsfromicons"><code class="tsd-tag">Static</code><span>get<wbr/>Layer<wbr/>Items<wbr/>From<wbr/>Icons</span><a href="#getlayeritemsfromicons" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -857,7 +897,7 @@ optional <code>iconList</code> collections and optional <code>iconImage</code> v
 provided icons, including any dynamically generated items for special layer types.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1110">packages/geoview-core/src/geo/utils/utilities.ts:1110</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1111">packages/geoview-core/src/geo/utils/utilities.ts:1111</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getlength"><code class="tsd-tag">Static</code><span>get<wbr/>Length</span><a href="#getlength" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -875,7 +915,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><p>The length of the given geometry</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2055">packages/geoview-core/src/geo/utils/utilities.ts:2055</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2108">packages/geoview-core/src/geo/utils/utilities.ts:2108</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getmapserverurl"><code class="tsd-tag">Static</code><span class="deprecated">get<wbr/>Map<wbr/>Server<wbr/>Url</span><a href="#getmapserverurl" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -900,7 +940,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-anchor-link" id="deprecated-1">Deprecated<a href="#deprecated-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>As it's not being used anymore (or only used by external developers?)</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L569">packages/geoview-core/src/geo/utils/utilities.ts:569</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L570">packages/geoview-core/src/geo/utils/utilities.ts:570</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getmetersperpixel"><code class="tsd-tag">Static</code><span>get<wbr/>Meters<wbr/>Per<wbr/>Pixel</span><a href="#getmetersperpixel" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -924,7 +964,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">number</span></h4><p>Number representing meters per pixel</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2090">packages/geoview-core/src/geo/utils/utilities.ts:2090</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2143">packages/geoview-core/src/geo/utils/utilities.ts:2143</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getogcserverurl"><code class="tsd-tag">Static</code><span class="deprecated">get<wbr/>OGC<wbr/>Server<wbr/>Url</span><a href="#getogcserverurl" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -946,7 +986,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-anchor-link" id="deprecated-2">Deprecated<a href="#deprecated-2" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>As it's not being used anymore (or only used by external developers?)</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L593">packages/geoview-core/src/geo/utils/utilities.ts:593</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L594">packages/geoview-core/src/geo/utils/utilities.ts:594</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getpointerpositionfrommapevent"><code class="tsd-tag">Static</code><span>get<wbr/>Pointer<wbr/>Position<wbr/>From<wbr/>Map<wbr/>Event</span><a href="#getpointerpositionfrommapevent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -967,7 +1007,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">TypeMapMouseInfo</span></h4><p>An object representing pointer position information in EPSG:4326</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2111">packages/geoview-core/src/geo/utils/utilities.ts:2111</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2164">packages/geoview-core/src/geo/utils/utilities.ts:2164</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getwfsservicemetadata"><code class="tsd-tag">Static</code><span>get<wbr/>WFS<wbr/>Service<wbr/>Metadata</span><a href="#getwfsservicemetadata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1007,7 +1047,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-anchor-link" id="throws-15">Throws<a href="#throws-15" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>When a network issue happened</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L375">packages/geoview-core/src/geo/utils/utilities.ts:375</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L376">packages/geoview-core/src/geo/utils/utilities.ts:376</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getwmsservicemetadata"><code class="tsd-tag">Static</code><span>get<wbr/>WMS<wbr/>Service<wbr/>Metadata</span><a href="#getwmsservicemetadata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1050,7 +1090,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-anchor-link" id="throws-20">Throws<a href="#throws-20" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>When a network issue happened</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L318">packages/geoview-core/src/geo/utils/utilities.ts:318</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L319">packages/geoview-core/src/geo/utils/utilities.ts:319</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="getwmtsservicemetadata"><code class="tsd-tag">Static</code><span>get<wbr/>WMTS<wbr/>Service<wbr/>Metadata</span><a href="#getwmtsservicemetadata" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1093,7 +1133,27 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-anchor-link" id="throws-25">Throws<a href="#throws-25" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>When a network issue happened</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L424">packages/geoview-core/src/geo/utils/utilities.ts:424</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L425">packages/geoview-core/src/geo/utils/utilities.ts:425</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="hasfeaturegeometryextent"><code class="tsd-tag">Static</code><span>has<wbr/>Feature<wbr/>Geometry<wbr/>Extent</span><a href="#hasfeaturegeometryextent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="hasfeaturegeometryextent-1"><span class="tsd-kind-call-signature">hasFeatureGeometryExtent</span><span class="tsd-signature-symbol">(</span><br/>    <span class="tsd-kind-parameter">feature</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">TypeFeatureInfoEntry</span><span class="tsd-signature-symbol">,</span><br/><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-kind-parameter">feature</span> <span class="tsd-signature-keyword">is</span> <span class="tsd-signature-type">TypeFeatureInfoEntry</span> <span class="tsd-signature-symbol">&amp;</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">extent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Extent</span> <span class="tsd-signature-symbol">}</span><a href="#hasfeaturegeometryextent-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Checks whether a feature info entry has a geometry with a valid, non-inverted extent.</p>
+<p>Entries without geometry (e.g. pure WMS GetFeatureInfo results) only carry the click point as extent,
+which does not represent the feature location.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">feature</span>: <span class="tsd-signature-type">TypeFeatureInfoEntry</span></span>
+<div class="tsd-comment tsd-typography"><p>The feature info entry to check</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-kind-parameter">feature</span> <span class="tsd-signature-keyword">is</span> <span class="tsd-signature-type">TypeFeatureInfoEntry</span> <span class="tsd-signature-symbol">&amp;</span> <span class="tsd-signature-symbol">{</span> <span class="tsd-kind-property">extent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Extent</span> <span class="tsd-signature-symbol">}</span></h4><p>True when the entry has a geometry and a valid, non-inverted extent</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1952">packages/geoview-core/src/geo/utils/utilities.ts:1952</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isesriproxy"><code class="tsd-tag">Static</code><span>is<wbr/>Esri<wbr/>Proxy</span><a href="#isesriproxy" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1111,7 +1171,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p><code>true</code> if the proxy URL includes &quot;executeFromProxy&quot;, indicating an Esri proxy; otherwise, <code>false</code>.</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L110">packages/geoview-core/src/geo/utils/utilities.ts:110</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L111">packages/geoview-core/src/geo/utils/utilities.ts:111</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isextentlonlat"><code class="tsd-tag">Static</code><span>is<wbr/>Extent<wbr/>Lon<wbr/>Lat</span><a href="#isextentlonlat" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1129,7 +1189,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p>Whether or not the extent is long/lat</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1982">packages/geoview-core/src/geo/utils/utilities.ts:1982</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2035">packages/geoview-core/src/geo/utils/utilities.ts:2035</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isgeojsonobject"><code class="tsd-tag">Static</code><span>is<wbr/>Geo<wbr/>JSON<wbr/>Object</span><a href="#isgeojsonobject" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1147,7 +1207,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p>True if the value appears to be a GeoJSON FeatureCollection, otherwise false</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1258">packages/geoview-core/src/geo/utils/utilities.ts:1258</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1259">packages/geoview-core/src/geo/utils/utilities.ts:1259</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isgmlgeometryfield"><code class="tsd-tag">Static</code><span>is<wbr/>Gml<wbr/>Geometry<wbr/>Field</span><a href="#isgmlgeometryfield" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1165,7 +1225,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p><code>true</code> if the field type is a GML geometry type; otherwise, <code>false</code></p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2222">packages/geoview-core/src/geo/utils/utilities.ts:2222</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2275">packages/geoview-core/src/geo/utils/utilities.ts:2275</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="ispointinextent"><code class="tsd-tag">Static</code><span>is<wbr/>Point<wbr/>In<wbr/>Extent</span><a href="#ispointinextent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1186,7 +1246,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p>True if point is within the extent, false otherwise</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1820">packages/geoview-core/src/geo/utils/utilities.ts:1820</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1821">packages/geoview-core/src/geo/utils/utilities.ts:1821</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isunwrappedlonlatcoord"><code class="tsd-tag">Static</code><span>is<wbr/>Unwrapped<wbr/>Lon<wbr/>Lat<wbr/>Coord</span><a href="#isunwrappedlonlatcoord" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1204,7 +1264,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p>Whether or not the coordinate is unwrapped</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2030">packages/geoview-core/src/geo/utils/utilities.ts:2030</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2083">packages/geoview-core/src/geo/utils/utilities.ts:2083</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isvalidextent"><code class="tsd-tag">Static</code><span>is<wbr/>Valid<wbr/>Extent</span><a href="#isvalidextent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1223,7 +1283,7 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p><code>true</code> when the extent is valid; otherwise, <code>false</code></p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1926">packages/geoview-core/src/geo/utils/utilities.ts:1926</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1927">packages/geoview-core/src/geo/utils/utilities.ts:1927</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isvalidlonlatcoord"><code class="tsd-tag">Static</code><span>is<wbr/>Valid<wbr/>Lon<wbr/>Lat<wbr/>Coord</span><a href="#isvalidlonlatcoord" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1241,7 +1301,26 @@ provided icons, including any dynamically generated items for special layer type
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">boolean</span></h4><p>Whether or not the coordinate is valid</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2018">packages/geoview-core/src/geo/utils/utilities.ts:2018</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2071">packages/geoview-core/src/geo/utils/utilities.ts:2071</a></li></ul></aside></div></li></ul></section>
+<section class="tsd-panel tsd-member">
+<h3 class="tsd-anchor-link" id="isvalidorderedextent"><code class="tsd-tag">Static</code><span>is<wbr/>Valid<wbr/>Ordered<wbr/>Extent</span><a href="#isvalidorderedextent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
+<ul class="tsd-signatures">
+<li class="">
+<div class="tsd-signature tsd-anchor-link" id="isvalidorderedextent-1"><span class="tsd-kind-call-signature">isValidOrderedExtent</span><span class="tsd-signature-symbol">(</span><span class="tsd-kind-parameter">extent</span><span class="tsd-signature-symbol">:</span> <span class="tsd-signature-type">Extent</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span><span class="tsd-signature-symbol">)</span><span class="tsd-signature-symbol">:</span> <span class="tsd-kind-parameter">extent</span> <span class="tsd-signature-keyword">is</span> <span class="tsd-signature-type">Extent</span><a href="#isvalidorderedextent-1" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></div>
+<div class="tsd-description">
+<div class="tsd-comment tsd-typography"><p>Checks whether an extent is valid (see <code>isValidExtent</code>) and not inverted (minimum not above maximum).</p>
+<p>Points (zero-size extents) are accepted.</p>
+</div>
+<div class="tsd-parameters">
+<h4 class="tsd-parameters-title">Parameters</h4>
+<ul class="tsd-parameter-list">
+<li><span><span class="tsd-kind-parameter">extent</span>: <span class="tsd-signature-type">Extent</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></span>
+<div class="tsd-comment tsd-typography"><p>The extent to check</p>
+</div></li></ul></div>
+<h4 class="tsd-returns-title">Returns <span class="tsd-kind-parameter">extent</span> <span class="tsd-signature-keyword">is</span> <span class="tsd-signature-type">Extent</span></h4><p>True when the extent is valid and not inverted</p>
+<aside class="tsd-sources">
+<ul>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1939">packages/geoview-core/src/geo/utils/utilities.ts:1939</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="isvectorlegend"><code class="tsd-tag">Static</code><span>is<wbr/>Vector<wbr/>Legend</span><a href="#isvectorlegend" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1262,7 +1341,7 @@ if the type attribute of the verifyIfLegend parameter is valid.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-kind-parameter">verifyIfLegend</span> <span class="tsd-signature-keyword">is</span> <a href="../interfaces/TypeVectorLegend.html" class="tsd-signature-type tsd-kind-interface">TypeVectorLegend</a></h4><p>True if the payload is valid</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1168">packages/geoview-core/src/geo/utils/utilities.ts:1168</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1169">packages/geoview-core/src/geo/utils/utilities.ts:1169</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="polygontoextent"><code class="tsd-tag">Static</code><span>polygon<wbr/>To<wbr/>Extent</span><a href="#polygontoextent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1280,7 +1359,7 @@ if the type attribute of the verifyIfLegend parameter is valid.</p>
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Extent</span></h4><p>The created extent</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1902">packages/geoview-core/src/geo/utils/utilities.ts:1902</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1903">packages/geoview-core/src/geo/utils/utilities.ts:1903</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="readepsgofgeojson"><code class="tsd-tag">Static</code><span>read<wbr/>EPSG<wbr/>Of<wbr/>Geo<wbr/>JSON</span><a href="#readepsgofgeojson" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1301,7 +1380,7 @@ a <code>crs</code> entry with a <code>properties.name</code> field in the form
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The normalized EPSG code (e.g., <code>&quot;EPSG:3005&quot;</code>), or undefined if the CRS is not defined</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1326">packages/geoview-core/src/geo/utils/utilities.ts:1326</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1327">packages/geoview-core/src/geo/utils/utilities.ts:1327</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="readepsgofgml"><code class="tsd-tag">Static</code><span>read<wbr/>EPSG<wbr/>Of<wbr/>GML</span><a href="#readepsgofgml" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1322,7 +1401,7 @@ an element with a <code>srsName</code> attribute in the form
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The normalized EPSG code (e.g., <code>&quot;EPSG:3005&quot;</code>), or undefined if the CRS is not defined</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1353">packages/geoview-core/src/geo/utils/utilities.ts:1353</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1354">packages/geoview-core/src/geo/utils/utilities.ts:1354</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="readfeaturefield"><code class="tsd-tag">Static</code><span>read<wbr/>Feature<wbr/>Field</span><a href="#readfeaturefield" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1343,7 +1422,7 @@ an element with a <code>srsName</code> attribute in the form
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">unknown</span></h4><p>A date-compatible value, or its string representation when the value is an unsupported object</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1183">packages/geoview-core/src/geo/utils/utilities.ts:1183</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1184">packages/geoview-core/src/geo/utils/utilities.ts:1184</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="readfeaturesfromesrijson"><code class="tsd-tag">Static</code><span>read<wbr/>Features<wbr/>From<wbr/>Esri<wbr/>JSON</span><a href="#readfeaturesfromesrijson" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1374,7 +1453,7 @@ When parsing fails due to invalid geometries, the method attempts to clean them 
 <h4 class="tsd-anchor-link" id="throws-26">Throws<a href="#throws-26" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>When the EsriJSON data is invalid and cannot be parsed, even after attempting to clean invalid geometries</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1383">packages/geoview-core/src/geo/utils/utilities.ts:1383</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1384">packages/geoview-core/src/geo/utils/utilities.ts:1384</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="readfeaturesfromgeojson"><code class="tsd-tag">Static</code><span>read<wbr/>Features<wbr/>From<wbr/>Geo<wbr/>JSON</span><a href="#readfeaturesfromgeojson" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1400,7 +1479,7 @@ When resolved, the projection is registered via <code>addProjectionIfMissing</co
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/SourceFeaturesInfo.html" class="tsd-signature-type tsd-kind-type-alias">SourceFeaturesInfo</a><span class="tsd-signature-symbol">&gt;</span></h4><p>A promise that resolves with the parsed features and the interpreted source data projection</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1439">packages/geoview-core/src/geo/utils/utilities.ts:1439</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1440">packages/geoview-core/src/geo/utils/utilities.ts:1440</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="readfeaturesfromkml"><code class="tsd-tag">Static</code><span>read<wbr/>Features<wbr/>From<wbr/>KML</span><a href="#readfeaturesfromkml" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1426,7 +1505,7 @@ When resolved, the projection is registered via <code>addProjectionIfMissing</co
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/SourceFeaturesInfo.html" class="tsd-signature-type tsd-kind-type-alias">SourceFeaturesInfo</a><span class="tsd-signature-symbol">&gt;</span></h4><p>A promise that resolves with the parsed features and the interpreted source data projection</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1567">packages/geoview-core/src/geo/utils/utilities.ts:1567</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1568">packages/geoview-core/src/geo/utils/utilities.ts:1568</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="readfeaturesfromwfs"><code class="tsd-tag">Static</code><span>read<wbr/>Features<wbr/>From<wbr/>WFS</span><a href="#readfeaturesfromwfs" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1455,7 +1534,7 @@ When resolved, the projection is registered via <code>addProjectionIfMissing</co
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/SourceFeaturesInfo.html" class="tsd-signature-type tsd-kind-type-alias">SourceFeaturesInfo</a><span class="tsd-signature-symbol">&gt;</span></h4><p>A promise that resolves with the parsed features and the interpreted source data projection</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1482">packages/geoview-core/src/geo/utils/utilities.ts:1482</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1483">packages/geoview-core/src/geo/utils/utilities.ts:1483</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="readfeaturesfromwkb"><code class="tsd-tag">Static</code><span>read<wbr/>Features<wbr/>From<wbr/>WKB</span><a href="#readfeaturesfromwkb" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1481,7 +1560,7 @@ The resolved projection is registered via <code>addProjectionIfMissing</code> be
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Promise</span><span class="tsd-signature-symbol">&lt;</span><a href="../types/SourceFeaturesInfo.html" class="tsd-signature-type tsd-kind-type-alias">SourceFeaturesInfo</a><span class="tsd-signature-symbol">&gt;</span></h4><p>A promise that resolves with the parsed features and the interpreted source data projection</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1529">packages/geoview-core/src/geo/utils/utilities.ts:1529</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1530">packages/geoview-core/src/geo/utils/utilities.ts:1530</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="replacecrsandbboxparam"><code class="tsd-tag">Static</code><span>replace<wbr/>CR<wbr/>Sand<wbr/>BBOX<wbr/>Param</span><a href="#replacecrsandbboxparam" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1505,7 +1584,7 @@ The resolved projection is registered via <code>addProjectionIfMissing</code> be
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>A new URL string with the updated BBOX parameter</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L609">packages/geoview-core/src/geo/utils/utilities.ts:609</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L610">packages/geoview-core/src/geo/utils/utilities.ts:610</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="validateesriproxyerror"><code class="tsd-tag">Static</code><span class="deprecated">validate<wbr/>Esri<wbr/>Proxy<wbr/>Error</span><a href="#validateesriproxyerror" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1533,7 +1612,7 @@ The resolved projection is registered via <code>addProjectionIfMissing</code> be
 <h4 class="tsd-anchor-link" id="deprecated-3">Deprecated<a href="#deprecated-3" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>The Esri proxy should be eventually completely replaced via the default configuration. Once it's gone, this can be removed for cleanup.</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L627">packages/geoview-core/src/geo/utils/utilities.ts:627</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L628">packages/geoview-core/src/geo/utils/utilities.ts:628</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="validateesriproxyerrorxml"><code class="tsd-tag">Static</code><span class="deprecated">validate<wbr/>Esri<wbr/>Proxy<wbr/>Error<wbr/>XML</span><a href="#validateesriproxyerrorxml" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1555,7 +1634,7 @@ The resolved projection is registered via <code>addProjectionIfMissing</code> be
 <h4 class="tsd-anchor-link" id="deprecated-4">Deprecated<a href="#deprecated-4" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>The Esri proxy should be eventually completely replaced via the default configuration. Once it's gone, this can be removed for cleanup.</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L640">packages/geoview-core/src/geo/utils/utilities.ts:640</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L641">packages/geoview-core/src/geo/utils/utilities.ts:641</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="validateextent"><code class="tsd-tag">Static</code><span>validate<wbr/>Extent</span><a href="#validateextent" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1576,7 +1655,7 @@ The resolved projection is registered via <code>addProjectionIfMissing</code> be
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Extent</span></h4><p>The validated extent</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1937">packages/geoview-core/src/geo/utils/utilities.ts:1937</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1990">packages/geoview-core/src/geo/utils/utilities.ts:1990</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="validateextentwhendefined"><code class="tsd-tag">Static</code><span>validate<wbr/>Extent<wbr/>When<wbr/>Defined</span><a href="#validateextentwhendefined" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1597,7 +1676,7 @@ The resolved projection is registered via <code>addProjectionIfMissing</code> be
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Extent</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The validated extent if it was defined, or undefined</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1970">packages/geoview-core/src/geo/utils/utilities.ts:1970</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2023">packages/geoview-core/src/geo/utils/utilities.ts:2023</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="wfsconvertgeometrytypetoolgeometrytype"><code class="tsd-tag">Static</code><span>wfs<wbr/>Convert<wbr/>Geometry<wbr/>Type<wbr/>To<wbr/>OL<wbr/>Geometry<wbr/>Type</span><a href="#wfsconvertgeometrytypetoolgeometrytype" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1619,7 +1698,7 @@ The resolved projection is registered via <code>addProjectionIfMissing</code> be
 <h4 class="tsd-anchor-link" id="throws-29">Throws<a href="#throws-29" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h4><p>When the geometry type is not supported</p>
 </div></div><aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2248">packages/geoview-core/src/geo/utils/utilities.ts:2248</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2301">packages/geoview-core/src/geo/utils/utilities.ts:2301</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="wkttogeometry"><code class="tsd-tag">Static</code><span>wkt<wbr/>To<wbr/>Geometry</span><a href="#wkttogeometry" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1640,7 +1719,7 @@ The resolved projection is registered via <code>addProjectionIfMissing</code> be
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">Geometry</span> <span class="tsd-signature-symbol">|</span> <span class="tsd-signature-type">undefined</span></h4><p>The Geometry representation of the wkt, or undefined if no wkt is provided</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L1226">packages/geoview-core/src/geo/utils/utilities.ts:1226</a></li></ul></aside></div></li></ul></section>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L1227">packages/geoview-core/src/geo/utils/utilities.ts:1227</a></li></ul></aside></div></li></ul></section>
 <section class="tsd-panel tsd-member">
 <h3 class="tsd-anchor-link" id="writegeometrytogml"><code class="tsd-tag">Static</code><span>write<wbr/>Geometry<wbr/>To<wbr/>GML</span><a href="#writegeometrytogml" aria-label="Permalink" class="tsd-anchor-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="../assets/icons.svg#icon-anchor"></use></svg></a></h3>
 <ul class="tsd-signatures">
@@ -1671,7 +1750,7 @@ namespace declarations to the supplied <code>gmlNamespace</code> (e.g.
 <h4 class="tsd-returns-title">Returns <span class="tsd-signature-type">string</span></h4><p>The serialized GML geometry as a string</p>
 <aside class="tsd-sources">
 <ul>
-<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/792dd1c25f9eb7192a35af7356e7830cb66b9d2d/packages/geoview-core/src/geo/utils/utilities.ts#L2180">packages/geoview-core/src/geo/utils/utilities.ts:2180</a></li></ul></aside></div></li></ul></section></section></details></div>
+<li>Defined in <a href="https://github.com/ymoisan/geoview/blob/d8337a2ec6ffa568bb915ee53ef10807f024cf92/packages/geoview-core/src/geo/utils/utilities.ts#L2233">packages/geoview-core/src/geo/utils/utilities.ts:2233</a></li></ul></aside></div></li></ul></section></section></details></div>
 <div class="col-sidebar">
 <div class="page-menu">
 <div class="tsd-navigation settings">
@@ -1692,7 +1771,7 @@ namespace declarations to the supplied <code>gmlNamespace</code> (e.g.
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Properties"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Properties</summary>
 <div><a href="#epsg_url"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>EPSG_<wbr/>URL</span></a><a href="#iso_8601_ref_dimension_interval"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Property"><use href="../assets/icons.svg#icon-1024"></use></svg><span>ISO_<wbr/>8601_<wbr/>REF_<wbr/>DIMENSION_<wbr/>INTERVAL</span></a></div></details>
 <details open class="tsd-accordion tsd-page-navigation-section"><summary class="tsd-accordion-summary" data-key="section-Methods"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><use href="../assets/icons.svg#icon-chevronDown"></use></svg>Methods</summary>
-<div><a href="#bboxtoextent2d"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>bbox<wbr/>To<wbr/>Extent2<wbr/>D</span></a><a href="#bufferextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>buffer<wbr/>Extent</span></a><a href="#calculatedistance"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>calculate<wbr/>Distance</span></a><a href="#converttypefeaturestyletoopenlayersstyle"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>convert<wbr/>Type<wbr/>Feature<wbr/>Style<wbr/>To<wbr/>Open<wbr/>Layers<wbr/>Style</span></a><a href="#coordformatdms"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>coord<wbr/>Format<wbr/>DMS</span></a><a href="#createemptybasemap"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Empty<wbr/>Basemap</span></a><a href="#ensureservicerequesturl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url</span></a><a href="#ensureservicerequesturldescribefeaturetype"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Describe<wbr/>Feature<wbr/>Type</span></a><a href="#ensureservicerequesturlgetcapabilities"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Capabilities</span></a><a href="#ensureservicerequesturlgetfeature"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Feature</span></a><a href="#ensureservicerequesturlgetlegendgraphic"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Legend<wbr/>Graphic</span></a><a href="#ensureservicerequesturlgetstyles"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Styles</span></a><a href="#ensureurlforopenlayerssource"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>URL<wbr/>For<wbr/>Open<wbr/>Layers<wbr/>Source</span></a><a href="#esriconvertesrigeometrytypetoolgeometrytype"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>esri<wbr/>Convert<wbr/>Esri<wbr/>Geometry<wbr/>Type<wbr/>To<wbr/>OL<wbr/>Geometry<wbr/>Type</span></a><a href="#extenttopolygon"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>extent<wbr/>To<wbr/>Polygon</span></a><a href="#fetchjsonwithproxyfallback"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fetch<wbr/>Json<wbr/>With<wbr/>Proxy<wbr/>Fallback</span></a><a href="#fetchtextwithproxyfallback"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fetch<wbr/>Text<wbr/>With<wbr/>Proxy<wbr/>Fallback</span></a><a href="#geojsontogeometry"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>geojson<wbr/>To<wbr/>Geometry</span></a><a href="#geometriesareequal"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>geometries<wbr/>Are<wbr/>Equal</span></a><a href="#geometrytowkt"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>geometry<wbr/>To<wbr/>WKT</span></a><a href="#getarea"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Area</span></a><a href="#getbaseurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Base<wbr/>Url</span></a><a href="#getdefaultdrawingstyle"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Default<wbr/>Drawing<wbr/>Style</span></a><a href="#getesriservicemetadata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>ESRI<wbr/>Service<wbr/>Metadata</span></a><a href="#getextentintersection"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Extent<wbr/>Intersection</span></a><a href="#getextentunion"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Extent<wbr/>Union</span></a><a href="#getgeojsoncoordinates"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Geo<wbr/>Json<wbr/>Coordinates</span></a><a href="#getgeojsonpolygons"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Geo<wbr/>Json<wbr/>Polygons</span></a><a href="#getlayericonimage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Layer<wbr/>Icon<wbr/>Image</span></a><a href="#getlayeritemsfromicons"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Layer<wbr/>Items<wbr/>From<wbr/>Icons</span></a><a href="#getlength"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Length</span></a><a href="#getmapserverurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Map<wbr/>Server<wbr/>Url</span></a><a href="#getmetersperpixel"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Meters<wbr/>Per<wbr/>Pixel</span></a><a href="#getogcserverurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>OGC<wbr/>Server<wbr/>Url</span></a><a href="#getpointerpositionfrommapevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Pointer<wbr/>Position<wbr/>From<wbr/>Map<wbr/>Event</span></a><a href="#getwfsservicemetadata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>WFS<wbr/>Service<wbr/>Metadata</span></a><a href="#getwmsservicemetadata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>WMS<wbr/>Service<wbr/>Metadata</span></a><a href="#getwmtsservicemetadata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>WMTS<wbr/>Service<wbr/>Metadata</span></a><a href="#isesriproxy"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Esri<wbr/>Proxy</span></a><a href="#isextentlonlat"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Extent<wbr/>Lon<wbr/>Lat</span></a><a href="#isgeojsonobject"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Geo<wbr/>JSON<wbr/>Object</span></a><a href="#isgmlgeometryfield"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Gml<wbr/>Geometry<wbr/>Field</span></a><a href="#ispointinextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Point<wbr/>In<wbr/>Extent</span></a><a href="#isunwrappedlonlatcoord"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Unwrapped<wbr/>Lon<wbr/>Lat<wbr/>Coord</span></a><a href="#isvalidextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Valid<wbr/>Extent</span></a><a href="#isvalidlonlatcoord"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Valid<wbr/>Lon<wbr/>Lat<wbr/>Coord</span></a><a href="#isvectorlegend"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Vector<wbr/>Legend</span></a><a href="#polygontoextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>polygon<wbr/>To<wbr/>Extent</span></a><a href="#readepsgofgeojson"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>EPSG<wbr/>Of<wbr/>Geo<wbr/>JSON</span></a><a href="#readepsgofgml"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>EPSG<wbr/>Of<wbr/>GML</span></a><a href="#readfeaturefield"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Feature<wbr/>Field</span></a><a href="#readfeaturesfromesrijson"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>Esri<wbr/>JSON</span></a><a href="#readfeaturesfromgeojson"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>Geo<wbr/>JSON</span></a><a href="#readfeaturesfromkml"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>KML</span></a><a href="#readfeaturesfromwfs"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>WFS</span></a><a href="#readfeaturesfromwkb"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>WKB</span></a><a href="#replacecrsandbboxparam"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>replace<wbr/>CR<wbr/>Sand<wbr/>BBOX<wbr/>Param</span></a><a href="#validateesriproxyerror"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate<wbr/>Esri<wbr/>Proxy<wbr/>Error</span></a><a href="#validateesriproxyerrorxml"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate<wbr/>Esri<wbr/>Proxy<wbr/>Error<wbr/>XML</span></a><a href="#validateextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate<wbr/>Extent</span></a><a href="#validateextentwhendefined"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate<wbr/>Extent<wbr/>When<wbr/>Defined</span></a><a href="#wfsconvertgeometrytypetoolgeometrytype"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>wfs<wbr/>Convert<wbr/>Geometry<wbr/>Type<wbr/>To<wbr/>OL<wbr/>Geometry<wbr/>Type</span></a><a href="#wkttogeometry"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>wkt<wbr/>To<wbr/>Geometry</span></a><a href="#writegeometrytogml"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>write<wbr/>Geometry<wbr/>To<wbr/>GML</span></a></div></details></div></details></div>
+<div><a href="#bboxtoextent2d"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>bbox<wbr/>To<wbr/>Extent2<wbr/>D</span></a><a href="#bufferextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>buffer<wbr/>Extent</span></a><a href="#calculatedistance"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>calculate<wbr/>Distance</span></a><a href="#converttypefeaturestyletoopenlayersstyle"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>convert<wbr/>Type<wbr/>Feature<wbr/>Style<wbr/>To<wbr/>Open<wbr/>Layers<wbr/>Style</span></a><a href="#coordformatdms"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>coord<wbr/>Format<wbr/>DMS</span></a><a href="#createemptybasemap"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>create<wbr/>Empty<wbr/>Basemap</span></a><a href="#ensureservicerequesturl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url</span></a><a href="#ensureservicerequesturldescribefeaturetype"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Describe<wbr/>Feature<wbr/>Type</span></a><a href="#ensureservicerequesturlgetcapabilities"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Capabilities</span></a><a href="#ensureservicerequesturlgetfeature"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Feature</span></a><a href="#ensureservicerequesturlgetlegendgraphic"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Legend<wbr/>Graphic</span></a><a href="#ensureservicerequesturlgetstyles"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>Service<wbr/>Request<wbr/>Url<wbr/>Get<wbr/>Styles</span></a><a href="#ensureurlforopenlayerssource"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>ensure<wbr/>URL<wbr/>For<wbr/>Open<wbr/>Layers<wbr/>Source</span></a><a href="#esriconvertesrigeometrytypetoolgeometrytype"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>esri<wbr/>Convert<wbr/>Esri<wbr/>Geometry<wbr/>Type<wbr/>To<wbr/>OL<wbr/>Geometry<wbr/>Type</span></a><a href="#extenttopolygon"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>extent<wbr/>To<wbr/>Polygon</span></a><a href="#fetchjsonwithproxyfallback"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fetch<wbr/>Json<wbr/>With<wbr/>Proxy<wbr/>Fallback</span></a><a href="#fetchtextwithproxyfallback"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>fetch<wbr/>Text<wbr/>With<wbr/>Proxy<wbr/>Fallback</span></a><a href="#geojsontogeometry"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>geojson<wbr/>To<wbr/>Geometry</span></a><a href="#geometriesareequal"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>geometries<wbr/>Are<wbr/>Equal</span></a><a href="#geometrytowkt"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>geometry<wbr/>To<wbr/>WKT</span></a><a href="#getarea"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Area</span></a><a href="#getbaseurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Base<wbr/>Url</span></a><a href="#getdefaultdrawingstyle"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Default<wbr/>Drawing<wbr/>Style</span></a><a href="#getesriservicemetadata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>ESRI<wbr/>Service<wbr/>Metadata</span></a><a href="#getextentintersection"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Extent<wbr/>Intersection</span></a><a href="#getextentunion"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Extent<wbr/>Union</span></a><a href="#getfeaturesgeometryextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Features<wbr/>Geometry<wbr/>Extent</span></a><a href="#getfeaturesoidfieldname"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Features<wbr/>Oid<wbr/>Field<wbr/>Name</span></a><a href="#getgeojsoncoordinates"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Geo<wbr/>Json<wbr/>Coordinates</span></a><a href="#getgeojsonpolygons"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Geo<wbr/>Json<wbr/>Polygons</span></a><a href="#getlayericonimage"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Layer<wbr/>Icon<wbr/>Image</span></a><a href="#getlayeritemsfromicons"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Layer<wbr/>Items<wbr/>From<wbr/>Icons</span></a><a href="#getlength"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Length</span></a><a href="#getmapserverurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Map<wbr/>Server<wbr/>Url</span></a><a href="#getmetersperpixel"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Meters<wbr/>Per<wbr/>Pixel</span></a><a href="#getogcserverurl"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>OGC<wbr/>Server<wbr/>Url</span></a><a href="#getpointerpositionfrommapevent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>Pointer<wbr/>Position<wbr/>From<wbr/>Map<wbr/>Event</span></a><a href="#getwfsservicemetadata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>WFS<wbr/>Service<wbr/>Metadata</span></a><a href="#getwmsservicemetadata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>WMS<wbr/>Service<wbr/>Metadata</span></a><a href="#getwmtsservicemetadata"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>get<wbr/>WMTS<wbr/>Service<wbr/>Metadata</span></a><a href="#hasfeaturegeometryextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>has<wbr/>Feature<wbr/>Geometry<wbr/>Extent</span></a><a href="#isesriproxy"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Esri<wbr/>Proxy</span></a><a href="#isextentlonlat"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Extent<wbr/>Lon<wbr/>Lat</span></a><a href="#isgeojsonobject"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Geo<wbr/>JSON<wbr/>Object</span></a><a href="#isgmlgeometryfield"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Gml<wbr/>Geometry<wbr/>Field</span></a><a href="#ispointinextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Point<wbr/>In<wbr/>Extent</span></a><a href="#isunwrappedlonlatcoord"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Unwrapped<wbr/>Lon<wbr/>Lat<wbr/>Coord</span></a><a href="#isvalidextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Valid<wbr/>Extent</span></a><a href="#isvalidlonlatcoord"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Valid<wbr/>Lon<wbr/>Lat<wbr/>Coord</span></a><a href="#isvalidorderedextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Valid<wbr/>Ordered<wbr/>Extent</span></a><a href="#isvectorlegend"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>is<wbr/>Vector<wbr/>Legend</span></a><a href="#polygontoextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>polygon<wbr/>To<wbr/>Extent</span></a><a href="#readepsgofgeojson"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>EPSG<wbr/>Of<wbr/>Geo<wbr/>JSON</span></a><a href="#readepsgofgml"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>EPSG<wbr/>Of<wbr/>GML</span></a><a href="#readfeaturefield"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Feature<wbr/>Field</span></a><a href="#readfeaturesfromesrijson"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>Esri<wbr/>JSON</span></a><a href="#readfeaturesfromgeojson"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>Geo<wbr/>JSON</span></a><a href="#readfeaturesfromkml"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>KML</span></a><a href="#readfeaturesfromwfs"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>WFS</span></a><a href="#readfeaturesfromwkb"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>read<wbr/>Features<wbr/>From<wbr/>WKB</span></a><a href="#replacecrsandbboxparam"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>replace<wbr/>CR<wbr/>Sand<wbr/>BBOX<wbr/>Param</span></a><a href="#validateesriproxyerror"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate<wbr/>Esri<wbr/>Proxy<wbr/>Error</span></a><a href="#validateesriproxyerrorxml"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate<wbr/>Esri<wbr/>Proxy<wbr/>Error<wbr/>XML</span></a><a href="#validateextent"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate<wbr/>Extent</span></a><a href="#validateextentwhendefined"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>validate<wbr/>Extent<wbr/>When<wbr/>Defined</span></a><a href="#wfsconvertgeometrytypetoolgeometrytype"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>wfs<wbr/>Convert<wbr/>Geometry<wbr/>Type<wbr/>To<wbr/>OL<wbr/>Geometry<wbr/>Type</span></a><a href="#wkttogeometry"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>wkt<wbr/>To<wbr/>Geometry</span></a><a href="#writegeometrytogml"><svg class="tsd-kind-icon" viewBox="0 0 24 24" aria-label="Method"><use href="../assets/icons.svg#icon-2048"></use></svg><span>write<wbr/>Geometry<wbr/>To<wbr/>GML</span></a></div></details></div></details></div>
 <div class="site-menu">
 <nav class="tsd-navigation"><a href="../modules.html">geoview-core - v2.3.0</a>
 <ul class="tsd-small-nested-navigation" id="tsd-nav-container">
